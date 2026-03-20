@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.production.local
+
+# Netlify
+.netlify/
+
+# Vercel
+.vercel/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+tsconfig.tsbuildinfo
+
+# Claude
+.claude/
+.agents/
+
+# Misc
+*.pack.gz
+*.pack.gz.old
